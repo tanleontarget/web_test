@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automation Test Playground</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="header">
+        <h1 id="page-title">🧪 Automation Test Playground</h1>
+        <p id="page-subtitle">Practice your automation testing skills with various UI elements</p>
+        <nav id="nav-bar">
+            <a href="#section-inputs" id="nav-inputs">Inputs</a>
+            <a href="#section-buttons" id="nav-buttons">Buttons</a>
+            <a href="#section-selects" id="nav-selects">Dropdowns</a>
+            <a href="#section-checkboxes" id="nav-checkboxes">Checkboxes</a>
+            <a href="#section-radio" id="nav-radio">Radio</a>
+            <a href="#section-links" id="nav-links">Links</a>
+            <a href="#section-table" id="nav-table">Table</a>
+            <a href="#section-alerts" id="nav-alerts">Alerts</a>
+            <a href="#section-frames" id="nav-frames">Frames</a>
+            <a href="#section-dynamic" id="nav-dynamic">Dynamic</a>
+            <a href="#section-dnd" id="nav-dnd">Drag &amp; Drop</a>
+            <a href="#section-forms" id="nav-forms">Forms</a>
+            <a href="#section-misc" id="nav-misc">Misc</a>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <!-- ==================== TEXT INPUTS ==================== -->
+        <section id="section-inputs" class="card">
+            <h2 id="inputs-heading">Text Inputs</h2>
+
+            <div class="form-group">
+                <label for="text-input" id="label-text">Text Input</label>
+                <input type="text" id="text-input" placeholder="Enter text here" name="text">
+            </div>
+
+            <div class="form-group">
+                <label for="email-input" id="label-email">Email Input</label>
+                <input type="email" id="email-input" placeholder="user@example.com" name="email">
+            </div>
+
+            <div class="form-group">
+                <label for="password-input" id="label-password">Password Input</label>
+                <input type="password" id="password-input" placeholder="Enter password" name="password">
+            </div>
+
+            <div class="form-group">
+                <label for="number-input" id="label-number">Number Input</label>
+                <input type="number" id="number-input" placeholder="0" min="0" max="100" name="number">
+            </div>
+
+            <div class="form-group">
+                <label for="date-input" id="label-date">Date Input</label>
+                <input type="date" id="date-input" name="date">
+            </div>
+
+            <div class="form-group">
+                <label for="search-input" id="label-search">Search Input</label>
+                <input type="search" id="search-input" placeholder="Search..." name="search">
+            </div>
+
+            <div class="form-group">
+                <label for="tel-input" id="label-tel">Phone Input</label>
+                <input type="tel" id="tel-input" placeholder="+1-234-567-8900" name="tel">
+            </div>
+
+            <div class="form-group">
+                <label for="url-input" id="label-url">URL Input</label>
+                <input type="url" id="url-input" placeholder="https://example.com" name="url">
+            </div>
+
+            <div class="form-group">
+                <label for="readonly-input" id="label-readonly">Read-only Input</label>
+                <input type="text" id="readonly-input" value="Cannot edit this" readonly>
+            </div>
+
+            <div class="form-group">
+                <label for="disabled-input" id="label-disabled">Disabled Input</label>
+                <input type="text" id="disabled-input" value="Disabled field" disabled>
+            </div>
+
+            <div class="form-group">
+                <label for="textarea-input" id="label-textarea">Textarea</label>
+                <textarea id="textarea-input" rows="4" placeholder="Enter multiple lines of text..." name="textarea"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="color-input" id="label-color">Color Picker</label>
+                <input type="color" id="color-input" value="#3b82f6" name="color">
+            </div>
+
+            <div class="form-group">
+                <label for="range-input" id="label-range">Range Slider: <span id="range-value">50</span></label>
+                <input type="range" id="range-input" min="0" max="100" value="50" name="range">
+            </div>
+
+            <div class="form-group">
+                <label for="time-input" id="label-time">Time Input</label>
+                <input type="time" id="time-input" name="time">
+            </div>
+
+            <div class="form-group">
+                <label for="file-input" id="label-file">File Upload</label>
+                <input type="file" id="file-input" name="file">
+            </div>
+
+            <div class="form-group">
+                <label for="multi-file-input" id="label-multi-file">Multiple File Upload</label>
+                <input type="file" id="multi-file-input" multiple name="multifile">
+            </div>
+        </section>
+
+        <!-- ==================== BUTTONS ==================== -->
+        <section id="section-buttons" class="card">
+            <h2 id="buttons-heading">Buttons</h2>
+
+            <div class="button-group">
+                <button id="btn-click" type="button">Click Me</button>
+                <button id="btn-double-click" type="button">Double Click Me</button>
+                <button id="btn-right-click" type="button">Right Click Me</button>
+                <button id="btn-disabled" type="button" disabled>Disabled Button</button>
+                <button id="btn-hidden" type="button" class="hidden-btn">Hidden Button</button>
+                <input type="submit" id="btn-submit" value="Submit Button">
+                <input type="reset" id="btn-reset" value="Reset Button">
+                <a href="#" id="btn-link" class="btn">Link as Button</a>
+            </div>
+
+            <div id="btn-click-result" class="result-box">Click result appears here</div>
+            <div id="btn-double-click-result" class="result-box">Double click result appears here</div>
+            <div id="btn-right-click-result" class="result-box">Right click result appears here</div>
+
+            <div class="form-group">
+                <label id="label-toggle">Toggle Button</label>
+                <button id="btn-toggle" type="button" class="toggle-off">OFF</button>
+            </div>
+
+            <div class="form-group">
+                <label id="label-counter">Counter: <span id="counter-value">0</span></label>
+                <button id="btn-increment" type="button">+</button>
+                <button id="btn-decrement" type="button">−</button>
+            </div>
+        </section>
+
+        <!-- ==================== SELECT / DROPDOWNS ==================== -->
+        <section id="section-selects" class="card">
+            <h2 id="selects-heading">Dropdowns / Select</h2>
+
+            <div class="form-group">
+                <label for="select-single" id="label-select-single">Single Select</label>
+                <select id="select-single" name="single-select">
+                    <option value="">-- Choose an option --</option>
+                    <option value="option1" id="opt-1">Option 1</option>
+                    <option value="option2" id="opt-2">Option 2</option>
+                    <option value="option3" id="opt-3">Option 3</option>
+                    <option value="option4" id="opt-4">Option 4</option>
+                </select>
+                <span id="select-single-result" class="inline-result"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="select-multi" id="label-select-multi">Multi Select (hold Ctrl/Cmd)</label>
+                <select id="select-multi" multiple size="5" name="multi-select">
+                    <option value="apple" id="opt-apple">Apple</option>
+                    <option value="banana" id="opt-banana">Banana</option>
+                    <option value="cherry" id="opt-cherry">Cherry</option>
+                    <option value="date" id="opt-date-fruit">Date</option>
+                    <option value="elderberry" id="opt-elderberry">Elderberry</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="select-grouped" id="label-select-grouped">Grouped Select</label>
+                <select id="select-grouped" name="grouped-select">
+                    <option value="">-- Choose --</option>
+                    <optgroup label="Fruits" id="optgroup-fruits">
+                        <option value="apple2">Apple</option>
+                        <option value="banana2">Banana</option>
+                    </optgroup>
+                    <optgroup label="Vegetables" id="optgroup-vegetables">
+                        <option value="carrot">Carrot</option>
+                        <option value="broccoli">Broccoli</option>
+                    </optgroup>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="datalist-input" id="label-datalist">Datalist (Autocomplete)</label>
+                <input list="languages" id="datalist-input" placeholder="Type a language..." name="datalist">
+                <datalist id="languages">
+                    <option value="JavaScript">
+                    <option value="Python">
+                    <option value="Java">
+                    <option value="C#">
+                    <option value="Ruby">
+                    <option value="Go">
+                    <option value="Rust">
+                </datalist>
+            </div>
+        </section>
+
+        <!-- ==================== CHECKBOXES ==================== -->
+        <section id="section-checkboxes" class="card">
+            <h2 id="checkboxes-heading">Checkboxes</h2>
+
+            <div class="checkbox-group">
+                <label id="label-cb-html"><input type="checkbox" id="cb-html" name="skills" value="html"> HTML</label>
+                <label id="label-cb-css"><input type="checkbox" id="cb-css" name="skills" value="css"> CSS</label>
+                <label id="label-cb-js"><input type="checkbox" id="cb-js" name="skills" value="javascript"> JavaScript</label>
+                <label id="label-cb-python"><input type="checkbox" id="cb-python" name="skills" value="python"> Python</label>
+                <label id="label-cb-java"><input type="checkbox" id="cb-java" name="skills" value="java"> Java</label>
+                <label id="label-cb-disabled"><input type="checkbox" id="cb-disabled" disabled> Disabled</label>
+                <label id="label-cb-checked-disabled"><input type="checkbox" id="cb-checked-disabled" checked disabled> Checked & Disabled</label>
+            </div>
+
+            <div class="form-group">
+                <button id="btn-check-all" type="button">Check All</button>
+                <button id="btn-uncheck-all" type="button">Uncheck All</button>
+            </div>
+
+            <p id="checkbox-result">Selected: none</p>
+        </section>
+
+        <!-- ==================== RADIO BUTTONS ==================== -->
+        <section id="section-radio" class="card">
+            <h2 id="radio-heading">Radio Buttons</h2>
+
+            <div class="radio-group">
+                <label id="label-radio-red"><input type="radio" id="radio-red" name="color-choice" value="red"> Red</label>
+                <label id="label-radio-green"><input type="radio" id="radio-green" name="color-choice" value="green"> Green</label>
+                <label id="label-radio-blue"><input type="radio" id="radio-blue" name="color-choice" value="blue"> Blue</label>
+                <label id="label-radio-yellow"><input type="radio" id="radio-yellow" name="color-choice" value="yellow"> Yellow</label>
+                <label id="label-radio-disabled"><input type="radio" id="radio-disabled" name="color-choice" value="disabled" disabled> Disabled</label>
+            </div>
+
+            <p id="radio-result">Selected color: none</p>
+        </section>
+
+        <!-- ==================== LINKS ==================== -->
+        <section id="section-links" class="card">
+            <h2 id="links-heading">Links</h2>
+
+            <ul id="link-list">
+                <li><a href="https://www.google.com" id="link-external" target="_blank" rel="noopener noreferrer">External Link (Google)</a></li>
+                <li><a href="#section-inputs" id="link-internal">Internal Anchor Link</a></li>
+                <li><a href="#" id="link-js-alert">Link with JS Alert</a></li>
+                <li><a href="#" id="link-disabled" class="disabled-link">Disabled Link</a></li>
+                <li><a href="#" id="link-new-tab" target="_blank" rel="noopener noreferrer">Opens in New Tab</a></li>
+                <li><a href="page2.html" id="link-page2">Go to Page 2</a></li>
+            </ul>
+        </section>
+
+        <!-- ==================== TABLE ==================== -->
+        <section id="section-table" class="card">
+            <h2 id="table-heading">Table</h2>
+
+            <div class="table-controls">
+                <input type="text" id="table-search" placeholder="Filter table...">
+                <button id="btn-sort-name" type="button">Sort by Name</button>
+                <button id="btn-add-row" type="button">Add Row</button>
+                <button id="btn-delete-row" type="button">Delete Last Row</button>
+            </div>
+
+            <table id="data-table">
+                <thead id="table-head">
+                    <tr>
+                        <th id="th-id">#</th>
+                        <th id="th-name">Name</th>
+                        <th id="th-email">Email</th>
+                        <th id="th-role">Role</th>
+                        <th id="th-status">Status</th>
+                        <th id="th-action">Action</th>
+                    </tr>
+                </thead>
+                <tbody id="table-body">
+                    <tr id="row-1">
+                        <td id="cell-1-1">1</td>
+                        <td id="cell-1-2">Alice Johnson</td>
+                        <td id="cell-1-3">alice@example.com</td>
+                        <td id="cell-1-4">Admin</td>
+                        <td id="cell-1-5"><span class="badge badge-active">Active</span></td>
+                        <td id="cell-1-6"><button class="btn-small btn-edit" data-row="1">Edit</button> <button class="btn-small btn-delete" data-row="1">Delete</button></td>
+                    </tr>
+                    <tr id="row-2">
+                        <td id="cell-2-1">2</td>
+                        <td id="cell-2-2">Bob Smith</td>
+                        <td id="cell-2-3">bob@example.com</td>
+                        <td id="cell-2-4">User</td>
+                        <td id="cell-2-5"><span class="badge badge-active">Active</span></td>
+                        <td id="cell-2-6"><button class="btn-small btn-edit" data-row="2">Edit</button> <button class="btn-small btn-delete" data-row="2">Delete</button></td>
+                    </tr>
+                    <tr id="row-3">
+                        <td id="cell-3-1">3</td>
+                        <td id="cell-3-2">Charlie Brown</td>
+                        <td id="cell-3-3">charlie@example.com</td>
+                        <td id="cell-3-4">Editor</td>
+                        <td id="cell-3-5"><span class="badge badge-inactive">Inactive</span></td>
+                        <td id="cell-3-6"><button class="btn-small btn-edit" data-row="3">Edit</button> <button class="btn-small btn-delete" data-row="3">Delete</button></td>
+                    </tr>
+                    <tr id="row-4">
+                        <td id="cell-4-1">4</td>
+                        <td id="cell-4-2">Diana Prince</td>
+                        <td id="cell-4-3">diana@example.com</td>
+                        <td id="cell-4-4">Admin</td>
+                        <td id="cell-4-5"><span class="badge badge-active">Active</span></td>
+                        <td id="cell-4-6"><button class="btn-small btn-edit" data-row="4">Edit</button> <button class="btn-small btn-delete" data-row="4">Delete</button></td>
+                    </tr>
+                    <tr id="row-5">
+                        <td id="cell-5-1">5</td>
+                        <td id="cell-5-2">Eve Wilson</td>
+                        <td id="cell-5-3">eve@example.com</td>
+                        <td id="cell-5-4">User</td>
+                        <td id="cell-5-5"><span class="badge badge-pending">Pending</span></td>
+                        <td id="cell-5-6"><button class="btn-small btn-edit" data-row="5">Edit</button> <button class="btn-small btn-delete" data-row="5">Delete</button></td>
+                    </tr>
+                </tbody>
+            </table>
+            <p id="table-row-count">Showing 5 rows</p>
+        </section>
+
+        <!-- ==================== ALERTS / POPUPS ==================== -->
+        <section id="section-alerts" class="card">
+            <h2 id="alerts-heading">Alerts, Confirms & Prompts</h2>
+
+            <div class="button-group">
+                <button id="btn-alert" type="button">JS Alert</button>
+                <button id="btn-confirm" type="button">JS Confirm</button>
+                <button id="btn-prompt" type="button">JS Prompt</button>
+            </div>
+
+            <p id="alert-result">Alert result appears here</p>
+
+            <h3 id="modal-heading">Modal Dialog</h3>
+            <button id="btn-open-modal" type="button">Open Modal</button>
+
+            <div id="modal-overlay" class="modal-overlay" style="display:none;">
+                <div id="modal-dialog" class="modal-dialog">
+                    <h3 id="modal-title">Modal Title</h3>
+                    <p id="modal-body">This is a modal dialog. You can interact with the elements inside.</p>
+                    <input type="text" id="modal-input" placeholder="Type inside modal...">
+                    <div class="modal-actions">
+                        <button id="btn-modal-ok" type="button">OK</button>
+                        <button id="btn-modal-cancel" type="button">Cancel</button>
+                    </div>
+                </div>
+            </div>
+
+            <h3 id="toast-heading">Toast Notifications</h3>
+            <div class="button-group">
+                <button id="btn-toast-success" type="button" class="btn-success">Success Toast</button>
+                <button id="btn-toast-error" type="button" class="btn-danger">Error Toast</button>
+                <button id="btn-toast-info" type="button" class="btn-info">Info Toast</button>
+            </div>
+            <div id="toast-container"></div>
+        </section>
+
+        <!-- ==================== IFRAMES ==================== -->
+        <section id="section-frames" class="card">
+            <h2 id="frames-heading">Iframes</h2>
+            <iframe id="iframe-1" srcdoc="
+                <html>
+                <body style='font-family:sans-serif; padding:16px;'>
+                    <h3 id='iframe-title'>Inside Iframe</h3>
+                    <p id='iframe-text'>This content is inside an iframe.</p>
+                    <input type='text' id='iframe-input' placeholder='Type here inside iframe'>
+                    <button id='iframe-btn' onclick='document.getElementById(&quot;iframe-result&quot;).textContent = document.getElementById(&quot;iframe-input&quot;).value'>Submit</button>
+                    <p id='iframe-result'></p>
+                </body>
+                </html>
+            " width="100%" height="200" title="Test Iframe"></iframe>
+
+            <iframe id="iframe-nested" srcdoc="
+                <html>
+                <body style='font-family:sans-serif; padding:16px; background:#f0f9ff;'>
+                    <h4 id='nested-title'>Nested Iframe Parent</h4>
+                    <iframe id='inner-iframe' srcdoc='<html><body style=&quot;padding:8px; font-family:sans-serif;&quot;><p id=&quot;deep-nested-text&quot;>Deep nested iframe content</p></body></html>' width=&quot;100%&quot; height=&quot;80&quot;></iframe>
+                </body>
+                </html>
+            " width="100%" height="180" title="Nested Iframe"></iframe>
+        </section>
+
+        <!-- ==================== DYNAMIC CONTENT ==================== -->
+        <section id="section-dynamic" class="card">
+            <h2 id="dynamic-heading">Dynamic Content</h2>
+
+            <div class="form-group">
+                <button id="btn-load-content" type="button">Load Content (2s delay)</button>
+                <div id="dynamic-content-area" class="result-box">Content will appear here after loading...</div>
+            </div>
+
+            <div class="form-group">
+                <button id="btn-show-hide" type="button">Toggle Visibility</button>
+                <div id="toggle-element" class="result-box">Now you see me!</div>
+            </div>
+
+            <div class="form-group">
+                <button id="btn-add-element" type="button">Add New Element</button>
+                <button id="btn-remove-element" type="button">Remove Last Element</button>
+                <div id="dynamic-list"></div>
+            </div>
+
+            <div class="form-group">
+                <label id="label-progress">Progress Bar: <span id="progress-value">0%</span></label>
+                <progress id="progress-bar" value="0" max="100"></progress>
+                <button id="btn-start-progress" type="button">Start Progress</button>
+            </div>
+
+            <div class="form-group">
+                <label id="label-countdown">Countdown Timer</label>
+                <span id="countdown-display" class="countdown">10</span>
+                <button id="btn-start-countdown" type="button">Start Countdown</button>
+            </div>
+
+            <div class="form-group">
+                <h3 id="infinite-scroll-heading">Infinite Scroll</h3>
+                <div id="infinite-scroll-container" class="scroll-container">
+                    <div class="scroll-item" id="scroll-item-1">Item 1</div>
+                    <div class="scroll-item" id="scroll-item-2">Item 2</div>
+                    <div class="scroll-item" id="scroll-item-3">Item 3</div>
+                    <div class="scroll-item" id="scroll-item-4">Item 4</div>
+                    <div class="scroll-item" id="scroll-item-5">Item 5</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== DRAG AND DROP ==================== -->
+        <section id="section-dnd" class="card">
+            <h2 id="dnd-heading">Drag and Drop</h2>
+
+            <div class="dnd-container">
+                <div id="drag-source" class="dnd-zone">
+                    <h3>Drag Items From Here</h3>
+                    <div class="draggable" id="drag-item-1" draggable="true">Item A</div>
+                    <div class="draggable" id="drag-item-2" draggable="true">Item B</div>
+                    <div class="draggable" id="drag-item-3" draggable="true">Item C</div>
+                </div>
+                <div id="drop-target" class="dnd-zone drop-zone">
+                    <h3>Drop Items Here</h3>
+                </div>
+            </div>
+
+            <h3 id="sortable-heading">Sortable List</h3>
+            <ul id="sortable-list" class="sortable-list">
+                <li class="sortable-item" id="sort-item-1" draggable="true">🍎 Apple</li>
+                <li class="sortable-item" id="sort-item-2" draggable="true">🍌 Banana</li>
+                <li class="sortable-item" id="sort-item-3" draggable="true">🍒 Cherry</li>
+                <li class="sortable-item" id="sort-item-4" draggable="true">🍇 Grape</li>
+                <li class="sortable-item" id="sort-item-5" draggable="true">🍊 Orange</li>
+            </ul>
+        </section>
+
+        <!-- ==================== FORM VALIDATION ==================== -->
+        <section id="section-forms" class="card">
+            <h2 id="forms-heading">Form with Validation</h2>
+
+            <form id="registration-form" novalidate>
+                <div class="form-group">
+                    <label for="form-firstname" id="label-form-firstname">First Name *</label>
+                    <input type="text" id="form-firstname" required minlength="2" name="firstname">
+                    <span class="error-msg" id="error-firstname"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="form-lastname" id="label-form-lastname">Last Name *</label>
+                    <input type="text" id="form-lastname" required minlength="2" name="lastname">
+                    <span class="error-msg" id="error-lastname"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="form-email" id="label-form-email">Email *</label>
+                    <input type="email" id="form-email" required name="form-email">
+                    <span class="error-msg" id="error-email"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="form-password" id="label-form-password">Password * (min 8 chars)</label>
+                    <input type="password" id="form-password" required minlength="8" name="form-password">
+                    <span class="error-msg" id="error-password"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="form-confirm-password" id="label-form-confirm">Confirm Password *</label>
+                    <input type="password" id="form-confirm-password" required name="confirm-password">
+                    <span class="error-msg" id="error-confirm-password"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="form-age" id="label-form-age">Age (18-120)</label>
+                    <input type="number" id="form-age" min="18" max="120" name="age">
+                    <span class="error-msg" id="error-age"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="form-website" id="label-form-website">Website</label>
+                    <input type="url" id="form-website" placeholder="https://..." name="website">
+                    <span class="error-msg" id="error-website"></span>
+                </div>
+
+                <div class="form-group">
+                    <label id="label-form-gender">Gender</label>
+                    <label><input type="radio" id="form-gender-male" name="gender" value="male"> Male</label>
+                    <label><input type="radio" id="form-gender-female" name="gender" value="female"> Female</label>
+                    <label><input type="radio" id="form-gender-other" name="gender" value="other"> Other</label>
+                </div>
+
+                <div class="form-group">
+                    <label for="form-country" id="label-form-country">Country</label>
+                    <select id="form-country" name="country">
+                        <option value="">-- Select Country --</option>
+                        <option value="us">United States</option>
+                        <option value="uk">United Kingdom</option>
+                        <option value="ca">Canada</option>
+                        <option value="au">Australia</option>
+                        <option value="de">Germany</option>
+                        <option value="fr">France</option>
+                        <option value="jp">Japan</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="form-bio" id="label-form-bio">Bio</label>
+                    <textarea id="form-bio" rows="3" maxlength="200" placeholder="Tell us about yourself..." name="bio"></textarea>
+                    <span id="bio-char-count">0/200</span>
+                </div>
+
+                <div class="form-group">
+                    <label id="label-form-terms">
+                        <input type="checkbox" id="form-terms" required name="terms"> I agree to the Terms and Conditions *
+                    </label>
+                    <span class="error-msg" id="error-terms"></span>
+                </div>
+
+                <div class="button-group">
+                    <button type="submit" id="btn-form-submit">Register</button>
+                    <button type="reset" id="btn-form-reset">Reset Form</button>
+                </div>
+
+                <div id="form-success-message" class="success-msg" style="display:none;">
+                    ✅ Registration successful! Welcome, <span id="form-success-name"></span>!
+                </div>
+            </form>
+        </section>
+
+        <!-- ==================== HOVER & MOUSE EVENTS ==================== -->
+        <section id="section-misc" class="card">
+            <h2 id="misc-heading">Miscellaneous Elements</h2>
+
+            <!-- Hover -->
+            <h3 id="hover-heading">Hover Effects</h3>
+            <div id="hover-area" class="hover-box">Hover over me!</div>
+            <div id="hover-result" class="result-box">Hover status: not hovering</div>
+
+            <div id="tooltip-trigger" class="tooltip-trigger">
+                Hover for Tooltip
+                <span id="tooltip-text" class="tooltip-text">This is a tooltip!</span>
+            </div>
+
+            <!-- Context menu -->
+            <h3 id="context-menu-heading">Custom Context Menu</h3>
+            <div id="context-menu-area" class="context-box">Right-click here for custom menu</div>
+            <div id="custom-context-menu" class="context-menu" style="display:none;">
+                <div class="context-menu-item" id="ctx-copy">📋 Copy</div>
+                <div class="context-menu-item" id="ctx-paste">📌 Paste</div>
+                <div class="context-menu-item" id="ctx-delete">🗑️ Delete</div>
+                <div class="context-menu-item" id="ctx-refresh">🔄 Refresh</div>
+            </div>
+            <p id="context-menu-result">Context menu result: none</p>
+
+            <!-- Keyboard Events -->
+            <h3 id="keyboard-heading">Keyboard Events</h3>
+            <input type="text" id="keyboard-input" placeholder="Type and watch events...">
+            <div id="keyboard-result" class="result-box">
+                <p>Key pressed: <span id="key-pressed">-</span></p>
+                <p>Key code: <span id="key-code">-</span></p>
+                <p>Modifier keys: <span id="modifier-keys">-</span></p>
+            </div>
+
+            <!-- Accordion -->
+            <h3 id="accordion-heading">Accordion</h3>
+            <div id="accordion" class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header" id="accordion-header-1" type="button">Section 1: What is Automation Testing?</button>
+                    <div class="accordion-body" id="accordion-body-1">
+                        <p>Automation testing uses specialized tools and scripts to execute test cases automatically, comparing actual outcomes with expected outcomes.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header" id="accordion-header-2" type="button">Section 2: Popular Testing Tools</button>
+                    <div class="accordion-body" id="accordion-body-2">
+                        <p>Selenium, Playwright, Cypress, Puppeteer, Robot Framework, TestCafe, and Appium are some of the most popular tools.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header" id="accordion-header-3" type="button">Section 3: Best Practices</button>
+                    <div class="accordion-body" id="accordion-body-3">
+                        <p>Use unique IDs for elements, keep tests independent, use page object model, and maintain a clean test data strategy.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tabs -->
+            <h3 id="tabs-heading">Tabs</h3>
+            <div id="tabs" class="tabs">
+                <div class="tab-headers">
+                    <button class="tab-header active" id="tab-header-1" data-tab="tab-1" type="button">Tab 1</button>
+                    <button class="tab-header" id="tab-header-2" data-tab="tab-2" type="button">Tab 2</button>
+                    <button class="tab-header" id="tab-header-3" data-tab="tab-3" type="button">Tab 3</button>
+                </div>
+                <div class="tab-body active" id="tab-1">
+                    <p id="tab-1-content">Content of Tab 1. This is the default active tab.</p>
+                </div>
+                <div class="tab-body" id="tab-2">
+                    <p id="tab-2-content">Content of Tab 2. Testing tab switching functionality.</p>
+                </div>
+                <div class="tab-body" id="tab-3">
+                    <p id="tab-3-content">Content of Tab 3. The last tab in the set.</p>
+                </div>
+            </div>
+
+            <!-- Content Editable -->
+            <h3 id="editable-heading">Content Editable</h3>
+            <div id="content-editable" contenteditable="true" class="editable-box">
+                This text is editable. Click here and start typing to change it!
+            </div>
+
+            <!-- Details/Summary -->
+            <h3 id="details-heading">Details / Summary</h3>
+            <details id="details-1">
+                <summary id="summary-1">Click to expand details</summary>
+                <p id="details-content-1">This content is revealed when the details element is opened. Great for testing expand/collapse.</p>
+            </details>
+
+            <!-- Images -->
+            <h3 id="images-heading">Images</h3>
+            <div class="image-gallery">
+                <img id="img-placeholder" src="https://via.placeholder.com/150" alt="Placeholder Image" width="150" height="150">
+                <img id="img-broken" src="broken-image-url.jpg" alt="Broken Image" width="150" height="150">
+            </div>
+
+            <!-- Shadow DOM -->
+            <h3 id="shadow-dom-heading">Shadow DOM</h3>
+            <div id="shadow-host"></div>
+
+            <!-- Nested Elements -->
+            <h3 id="nested-heading">Nested / Complex Selectors</h3>
+            <div id="nested-container" class="nested-demo">
+                <div id="level-1" class="level" data-level="1">
+                    Level 1
+                    <div id="level-2" class="level" data-level="2">
+                        Level 2
+                        <div id="level-3" class="level" data-level="3">
+                            Level 3
+                            <span id="deep-text" class="highlight" data-testid="deep-element">Deep nested text</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Multiple Same Class -->
+            <h3 id="multi-class-heading">Elements with Same Class</h3>
+            <ul id="same-class-list">
+                <li class="list-item" id="item-1" data-index="0">First item</li>
+                <li class="list-item" id="item-2" data-index="1">Second item</li>
+                <li class="list-item" id="item-3" data-index="2">Third item</li>
+                <li class="list-item" id="item-4" data-index="3">Fourth item</li>
+                <li class="list-item" id="item-5" data-index="4">Fifth item</li>
+            </ul>
+
+            <!-- Window Handling -->
+            <h3 id="window-heading">Window Handling</h3>
+            <button id="btn-new-window" type="button">Open New Window</button>
+            <button id="btn-print" type="button">Print Page</button>
+            <button id="btn-scroll-top" type="button">Scroll to Top</button>
+            <button id="btn-scroll-bottom" type="button">Scroll to Bottom</button>
+
+            <!-- Local/Session Storage -->
+            <h3 id="storage-heading">Browser Storage</h3>
+            <div class="form-group">
+                <input type="text" id="storage-key" placeholder="Key">
+                <input type="text" id="storage-value" placeholder="Value">
+            </div>
+            <div class="button-group">
+                <button id="btn-set-local" type="button">Set Local Storage</button>
+                <button id="btn-get-local" type="button">Get Local Storage</button>
+                <button id="btn-set-session" type="button">Set Session Storage</button>
+                <button id="btn-get-session" type="button">Get Session Storage</button>
+                <button id="btn-clear-storage" type="button">Clear All Storage</button>
+            </div>
+            <p id="storage-result">Storage result: none</p>
+
+            <!-- Cookies -->
+            <h3 id="cookies-heading">Cookies</h3>
+            <div class="button-group">
+                <button id="btn-set-cookie" type="button">Set Test Cookie</button>
+                <button id="btn-get-cookies" type="button">Get All Cookies</button>
+                <button id="btn-delete-cookies" type="button">Delete All Cookies</button>
+            </div>
+            <p id="cookie-result">Cookie result: none</p>
+        </section>
+
+    </main>
+
+    <footer id="footer">
+        <p id="footer-text">&copy; 2026 Automation Test Playground - Built for Learning</p>
+        <p id="footer-links">
+            <a href="#header" id="footer-back-top">⬆ Back to Top</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
